@@ -1,7 +1,7 @@
 👋 My name is Cristian Soto  
 QA Engineer | Test Automation Engineer  
 
-I build scalable test automation frameworks using Playwright + JavaScript, focusing on reliability, maintainability, and CI integration.
+I have 3 years of QA experience, including hands-on training and professional software testing. I build scalable test automation frameworks using Playwright + JavaScript, focusing on reliability, maintainability, and CI integration.
 
 ---
 
